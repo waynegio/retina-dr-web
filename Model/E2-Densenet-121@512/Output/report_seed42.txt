@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+       No DR     0.8558    0.9787    0.9132      1880
+        Mild     0.3023    0.4815    0.3714       189
+    Moderate     0.8938    0.6198    0.7320      1344
+      Severe     0.5690    0.4648    0.5116        71
+         PDR     0.8594    0.8000    0.8286       275
+  Ungradable     0.8235    0.9711    0.8912       346
+
+    accuracy                         0.8168      4105
+   macro avg     0.7173    0.7193    0.7080      4105
+weighted avg     0.8353    0.8168    0.8144      4105

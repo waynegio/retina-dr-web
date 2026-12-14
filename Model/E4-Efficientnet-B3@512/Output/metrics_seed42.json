@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "best_epoch": 20,
+  "val_macro_f1": 0.7272966310748686,
+  "test_accuracy": 0.8112058465286236,
+  "test_macro_f1": 0.6991445557804018,
+  "test_macro_precision": 0.6897645420271284,
+  "test_macro_recall": 0.7278542387562424,
+  "test_weighted_f1": 0.8106108615078135,
+  "test_macro_auc_ovr": 0.9287673514535433,
+  "test_qwk_grade0_4": 0.8561424505125694,
+  "test_qwk_coverage": 0.9023142509135201
+}

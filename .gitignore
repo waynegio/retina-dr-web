@@ -1,0 +1,14 @@
+# Dependencies & build
+node_modules/
+.next/
+out/
+
+# Environment files
+.env
+.env*.local
+
+# Agent skills & design docs
+.agents/
+AGENTS.md
+skills-lock.json
+DESIGN.md

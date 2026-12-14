@@ -1,0 +1,93 @@
+{
+  "totalImages": 13673,
+  "classNames": [
+    "No DR",
+    "Mild",
+    "Moderate",
+    "Severe",
+    "PDR",
+    "Ungradable"
+  ],
+  "totalCounts": [
+    6266,
+    630,
+    4477,
+    236,
+    913,
+    1151
+  ],
+  "splits": {
+    "train": {
+      "total": 6835,
+      "counts": [
+        3133,
+        315,
+        2238,
+        118,
+        456,
+        575
+      ]
+    },
+    "valid": {
+      "total": 2733,
+      "counts": [
+        1253,
+        126,
+        895,
+        47,
+        182,
+        230
+      ]
+    },
+    "test": {
+      "total": 4105,
+      "counts": [
+        1880,
+        189,
+        1344,
+        71,
+        275,
+        346
+      ]
+    }
+  },
+  "cacheResolution": 512,
+  "samples": [
+    {
+      "label": 0,
+      "className": "No DR",
+      "filename": "20170413102628830.jpg",
+      "src": "/samples/class-0-20170413102628830.png"
+    },
+    {
+      "label": 1,
+      "className": "Mild",
+      "filename": "007-2809-100.jpg",
+      "src": "/samples/class-1-007-2809-100.png"
+    },
+    {
+      "label": 2,
+      "className": "Moderate",
+      "filename": "007-5953-300.jpg",
+      "src": "/samples/class-2-007-5953-300.png"
+    },
+    {
+      "label": 3,
+      "className": "Severe",
+      "filename": "007-5988-300.jpg",
+      "src": "/samples/class-3-007-5988-300.png"
+    },
+    {
+      "label": 4,
+      "className": "PDR",
+      "filename": "007-6961-400.jpg",
+      "src": "/samples/class-4-007-6961-400.png"
+    },
+    {
+      "label": 5,
+      "className": "Ungradable",
+      "filename": "007-8442-603.jpg",
+      "src": "/samples/class-5-007-8442-603.png"
+    }
+  ]
+}
