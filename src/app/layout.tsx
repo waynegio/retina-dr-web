@@ -10,7 +10,7 @@ import { SiteNav } from "@/components/SiteNav";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "DDR Retinal Grading | Diabetic Retinopathy ONNX Workbench",
+  title: "Diabetic Retinopathy Grading | OIA-DDR",
   description:
     "Browser-side ONNX inference, dataset exploratory analysis, and test-set evaluation for DenseNet-121 and EfficientNet-B3 models trained on the DDR fundus dataset.",
 };
@@ -30,7 +30,7 @@ export default function RootLayout({
         <footer className="border-t border-[var(--border)] bg-[var(--surface)]">
           <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-[var(--ink-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
             <p>
-              DDR Retinal Grading Workbench. Trained on the DDR dataset (13,673 fundus images across 6 classes).
+              Diabetic Retinopathy Grading. Trained on the OIA-DDR dataset (13,673 fundus images across 6 classes).
             </p>
             <p>Research and educational demonstration only. Not a cleared medical device.</p>
           </div>

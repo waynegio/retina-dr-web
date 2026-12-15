@@ -21,17 +21,17 @@ export default function HomePage() {
       <section className="grid gap-8 border-b border-[var(--border)] pb-10 lg:grid-cols-12 lg:items-center">
         <div className="space-y-5 lg:col-span-7">
           <p className="font-mono-tabular text-xs font-medium uppercase tracking-wider text-[var(--accent)]">
-            DDR Dataset · 6-Class Fundus Screening · Browser ONNX
+            DDR Dataset · 6-Class Fundus Screening · 4 Models
           </p>
           <h1 className="text-3xl font-bold tracking-tight text-[var(--ink)] sm:text-4xl">
-            Diabetic Retinopathy Grading in Your Browser
+            Deep Learning for DR Severity Classification
           </h1>
           <p className="max-w-2xl text-base leading-relaxed text-[var(--ink-muted)]">
             Run four trained convolutional models (DenseNet-121 and
             EfficientNet-B3 at 300px and 512px) directly on retinal fundus
             images using{" "}
             <span className="font-mono-tabular text-sm text-[var(--ink)]">
-              onnxruntime-web
+              ONNX-Runtime
             </span>
             . Images stay on your device during preprocessing and inference.
           </p>

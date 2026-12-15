@@ -51,7 +51,7 @@ export function SiteNav() {
             <circle cx="12" cy="12" r="4" stroke="#A83B1B" strokeWidth="1.75" />
             <path d="M12 2.5V5.5M12 18.5V21.5M2.5 12H5.5M18.5 12H21.5" stroke="#141A21" strokeWidth="1.5" />
           </svg>
-          <span className="text-base font-bold tracking-tight">DDR Retinal Grading</span>
+          <span className="text-base font-bold tracking-tight">Diabetic Retinopathy Grading</span>
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
